@@ -35,8 +35,8 @@ const ContactSection = () => {
         <div className="flex justify-center gap-6 mb-10">
           {[
             { icon: Mail, href: "mailto:mohammedsinanarar@gmail.com", label: "Email" },
-            { icon: Github, href: "https://github.com/mohammedsinanarar", label: "GitHub" },
-            { icon: Linkedin, href: "https://linkedin.com/in/mohammedsinanarar", label: "LinkedIn" },
+            { icon: Code2, href: "https://github.com/mohammedsinanarar", label: "GitHub" },
+            { icon: UserCircle, href: "https://linkedin.com/in/mohammedsinanarar", label: "LinkedIn" },
           ].map((link) => (
             <a
               key={link.label}

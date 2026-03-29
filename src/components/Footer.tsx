@@ -9,8 +9,8 @@ const Footer = () => (
       <div className="flex gap-4">
         {[
           { icon: Mail, href: "mailto:mohammedsinanarar@gmail.com" },
-          { icon: Github, href: "https://github.com/mohammedsinanarar" },
-          { icon: Linkedin, href: "https://linkedin.com/in/mohammedsinanarar" },
+          { icon: Code2, href: "https://github.com/mohammedsinanarar" },
+          { icon: UserCircle, href: "https://linkedin.com/in/mohammedsinanarar" },
         ].map((l, i) => (
           <a
             key={i}
