@@ -18,8 +18,8 @@ const categories = [
     skills: ["ESP8266", "Arduino", "Sensors"],
   },
   {
-    title: "Tools",
-    skills: ["GitHub", "APIs"],
+    title: "Tools & Platforms",
+    skills: ["GitHub", "Git", "VS Code", "Arduino IDE", "PlatformIO", "Thonny", "Postman", "Docker", "Firebase", "Linux", "APIs"],
   },
 ];
 
