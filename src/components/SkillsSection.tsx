@@ -3,7 +3,11 @@ import { motion } from "framer-motion";
 const categories = [
   {
     title: "Programming",
-    skills: ["Python", "JavaScript", "C/C++"],
+    skills: ["Python", "JavaScript", "TypeScript", "C/C++", "Embedded C", "SQL"],
+  },
+  {
+    title: "Web & Scripting",
+    skills: ["Node.js", "HTML", "CSS", "MicroPython"],
   },
   {
     title: "Technologies",
