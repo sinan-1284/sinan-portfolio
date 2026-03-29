@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Code2, UserCircle, Mail } from "lucide-react";
 
 const Footer = () => (
   <footer className="border-t border-border py-8 px-4">

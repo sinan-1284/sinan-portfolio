@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Github, Linkedin, Send } from "lucide-react";
+import { Mail, Send, Code2, UserCircle } from "lucide-react";
 import { useState } from "react";
 
 const ContactSection = () => {
