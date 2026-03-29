@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    /* 🌌 BASE COLORS */
+    --background: 220 20% 5%;
+    --foreground: 45 100% 90%;
+
+    --card: 220 15% 10%;
+    --card-foreground: 45 100% 90%;
+
+    --popover: 220 15% 10%;
+    --popover-foreground: 45 100% 90%;
+
+    /* 🟡 GOLD THEME */
+    --primary: 45 95% 55%;
+    --primary-foreground: 220 15% 10%;
+
+    --secondary: 45 80% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 45 100% 65%;
+    --accent-foreground: 220 15% 10%;
+
+    --muted: 220 10% 18%;
+    --muted-foreground: 45 30% 70%;
+
+    --border: 220 10% 20%;
+    --input: 220 10% 20%;
+    --ring: 45 95% 55%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --radius: 0.75rem;
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* 🔥 EFFECTS */
+    --glow-primary: 0 0 50px hsl(45 95% 55% / 0.35);
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(45 95% 55%),
+      hsl(35 90% 45%)
+    );
+
+    --gradient-card: linear-gradient(
+      145deg,
+      hsl(220 15% 12%),
+      hsl(220 15% 6%)
+    );
+  }
+
+  .light {
+    --background: 45 30% 96%;
+    --foreground: 220 20% 15%;
+
+    --card: 45 20% 92%;
+    --card-foreground: 220 20% 15%;
+
+    --primary: 45 90% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 70% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 45 95% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --border: 45 20% 85%;
+    --input: 45 20% 85%;
+    --ring: 45 90% 50%;
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(45 90% 50%),
+      hsl(35 80% 45%)
+    );
+  }
+}
+
+/* 🔥 GLOBAL BASE STYLES */
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: hsl(var(--foreground));
+
+    /* 💎 PREMIUM BACKGROUND */
+    background:
+      radial-gradient(
+        circle at 20% 20%,
+        hsl(45 95% 55% / 0.08),
+        transparent 40%
+      ),
+      radial-gradient(
+        circle at 80% 0%,
+        hsl(45 95% 55% / 0.06),
+        transparent 40%
+      ),
+      linear-gradient(
+        180deg,
+        hsl(220 20% 6%),
+        hsl(220 20% 4%)
+      );
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* 🔥 UTILITIES */
+@layer utilities {
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .glow-box {
+    box-shadow: var(--glow-primary);
+  }
+
+  .card-gradient {
+    background: var(--gradient-card);
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28 px-4;
+  }
+}
