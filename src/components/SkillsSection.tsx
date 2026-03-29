@@ -49,7 +49,7 @@ const SkillsSection = () => (
             </h3>
             <div className="flex flex-wrap gap-2">
               {cat.skills.map((s) => (
-                  <span
+                <span
                   key={s}
                   className="px-3 py-1.5 text-xs font-medium rounded-full bg-transparent text-foreground border border-border"
                 >
@@ -65,3 +65,4 @@ const SkillsSection = () => (
 );
 
 export default SkillsSection;
+

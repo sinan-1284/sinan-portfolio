@@ -29,7 +29,6 @@ const Navbar = () => {
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
             >
               {l.label}
-              
             </a>
           ))}
           <button
@@ -84,3 +83,4 @@ const Navbar = () => {
 };
 
 export default Navbar;
+

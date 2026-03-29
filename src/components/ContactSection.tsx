@@ -7,7 +7,7 @@ const ContactSection = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const mailto = `mailto:mohammedsinanarar@gmail.com?subject=Portfolio Contact from ${form.name}&body=${encodeURIComponent(form.message)}`;
+    const mailto = `mailto:mhdsinan1284@gmail.com?subject=Portfolio Contact from ${form.name}&body=${encodeURIComponent(form.message)}`;
     window.open(mailto);
   };
 
@@ -36,7 +36,7 @@ const ContactSection = () => {
           {[
             { icon: Mail, href: "mailto:mhdsinan1284@gmail.com", label: "Email" },
             { icon: Code2, href: "https://github.com/sinan-1284", label: "GitHub" },
-            { icon: UserCircle, href: "https://linkedin.com/in/mhdsinan1284", label: "LinkedIn" },
+            { icon: UserCircle, href: "https://www.linkedin.com/in/mhdsinan1284/", label: "LinkedIn" },
           ].map((link) => (
             <a
               key={link.label}
@@ -98,3 +98,4 @@ const ContactSection = () => {
 };
 
 export default ContactSection;
+
